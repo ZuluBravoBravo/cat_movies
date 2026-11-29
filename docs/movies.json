@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T02:47:49.184Z",
+  "generatedAt": "2026-11-29T11:28:43.731Z",
   "source": "https://www.catamountarts.org/shows/by-genre/film/",
   "days": [
     {
@@ -49,6 +49,42 @@
           "dateKey": "2026-12-03",
           "time": "7:00 pm",
           "runtimeMinutes": 101
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "label": "Friday, December 4",
+      "movies": [
+        {
+          "slug": "wicker",
+          "title": "Wicker",
+          "url": "https://www.catamountarts.org/show/details/wicker/",
+          "dateKey": "2026-12-04",
+          "time": "7:00 pm",
+          "runtimeMinutes": 105
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "label": "Saturday, December 5",
+      "movies": [
+        {
+          "slug": "wicker",
+          "title": "Wicker",
+          "url": "https://www.catamountarts.org/show/details/wicker/",
+          "dateKey": "2026-12-05",
+          "time": "5:00 pm",
+          "runtimeMinutes": 105
+        },
+        {
+          "slug": "wicker",
+          "title": "Wicker",
+          "url": "https://www.catamountarts.org/show/details/wicker/",
+          "dateKey": "2026-12-05",
+          "time": "7:00 pm",
+          "runtimeMinutes": 105
         }
       ]
     },
@@ -133,42 +169,6 @@
           "title": "Wicker",
           "url": "https://www.catamountarts.org/show/details/wicker/",
           "dateKey": "2026-12-12",
-          "time": "7:00 pm",
-          "runtimeMinutes": 105
-        }
-      ]
-    },
-    {
-      "date": "2026-12-13",
-      "label": "Sunday, December 13",
-      "movies": [
-        {
-          "slug": "wicker",
-          "title": "Wicker",
-          "url": "https://www.catamountarts.org/show/details/wicker/",
-          "dateKey": "2026-12-13",
-          "time": "1:30 pm",
-          "runtimeMinutes": 105
-        }
-      ]
-    },
-    {
-      "date": "2026-12-16",
-      "label": "Wednesday, December 16",
-      "movies": [
-        {
-          "slug": "wicker",
-          "title": "Wicker",
-          "url": "https://www.catamountarts.org/show/details/wicker/",
-          "dateKey": "2026-12-16",
-          "time": "1:30 pm",
-          "runtimeMinutes": 105
-        },
-        {
-          "slug": "wicker",
-          "title": "Wicker",
-          "url": "https://www.catamountarts.org/show/details/wicker/",
-          "dateKey": "2026-12-16",
           "time": "7:00 pm",
           "runtimeMinutes": 105
         }
