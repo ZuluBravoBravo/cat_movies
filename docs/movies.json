@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T16:25:05.632Z",
+  "generatedAt": "2026-12-02T14:00:36.986Z",
   "source": "https://www.catamountarts.org/shows/by-genre/film/",
   "days": [
     {
@@ -221,6 +221,14 @@
           "dateKey": "2026-12-23",
           "time": "1:30 pm",
           "runtimeMinutes": 157
+        },
+        {
+          "slug": "la-bola-negra",
+          "title": "La Bola Negra",
+          "url": "https://www.catamountarts.org/show/details/la-bola-negra/",
+          "dateKey": "2026-12-23",
+          "time": "7:00 pm",
+          "runtimeMinutes": 157
         }
       ]
     },
@@ -264,14 +272,6 @@
       "date": "2026-12-30",
       "label": "Wednesday, December 30",
       "movies": [
-        {
-          "slug": "la-bola-negra",
-          "title": "La Bola Negra",
-          "url": "https://www.catamountarts.org/show/details/la-bola-negra/",
-          "dateKey": "2026-12-30",
-          "time": "1:30 pm",
-          "runtimeMinutes": 157
-        },
         {
           "slug": "la-bola-negra",
           "title": "La Bola Negra",
