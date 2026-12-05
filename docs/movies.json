@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T01:11:20.167Z",
+  "generatedAt": "2026-12-05T09:30:47.883Z",
   "source": "https://www.catamountarts.org/shows/by-genre/film/",
   "days": [
     {
@@ -75,42 +75,6 @@
       ]
     },
     {
-      "date": "2026-12-11",
-      "label": "Friday, December 11",
-      "movies": [
-        {
-          "slug": "wicker",
-          "title": "Wicker",
-          "url": "https://www.catamountarts.org/show/details/wicker/",
-          "dateKey": "2026-12-11",
-          "time": "7:00 pm",
-          "runtimeMinutes": 105
-        }
-      ]
-    },
-    {
-      "date": "2026-12-12",
-      "label": "Saturday, December 12",
-      "movies": [
-        {
-          "slug": "wicker",
-          "title": "Wicker",
-          "url": "https://www.catamountarts.org/show/details/wicker/",
-          "dateKey": "2026-12-12",
-          "time": "5:00 pm",
-          "runtimeMinutes": 105
-        },
-        {
-          "slug": "wicker",
-          "title": "Wicker",
-          "url": "https://www.catamountarts.org/show/details/wicker/",
-          "dateKey": "2026-12-12",
-          "time": "7:00 pm",
-          "runtimeMinutes": 105
-        }
-      ]
-    },
-    {
       "date": "2026-12-13",
       "label": "Sunday, December 13",
       "movies": [
@@ -120,6 +84,42 @@
           "url": "https://www.catamountarts.org/show/details/wicker/",
           "dateKey": "2026-12-13",
           "time": "1:30 pm",
+          "runtimeMinutes": 105
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "label": "Wednesday, December 16",
+      "movies": [
+        {
+          "slug": "wicker",
+          "title": "Wicker",
+          "url": "https://www.catamountarts.org/show/details/wicker/",
+          "dateKey": "2026-12-16",
+          "time": "1:30 pm",
+          "runtimeMinutes": 105
+        },
+        {
+          "slug": "wicker",
+          "title": "Wicker",
+          "url": "https://www.catamountarts.org/show/details/wicker/",
+          "dateKey": "2026-12-16",
+          "time": "7:00 pm",
+          "runtimeMinutes": 105
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "label": "Thursday, December 17",
+      "movies": [
+        {
+          "slug": "wicker",
+          "title": "Wicker",
+          "url": "https://www.catamountarts.org/show/details/wicker/",
+          "dateKey": "2026-12-17",
+          "time": "7:00 pm",
           "runtimeMinutes": 105
         }
       ]
@@ -207,6 +207,14 @@
           "dateKey": "2026-12-26",
           "time": "4:00 pm",
           "runtimeMinutes": 157
+        },
+        {
+          "slug": "la-bola-negra",
+          "title": "La Bola Negra",
+          "url": "https://www.catamountarts.org/show/details/la-bola-negra/",
+          "dateKey": "2026-12-26",
+          "time": "7:00 pm",
+          "runtimeMinutes": 157
         }
       ]
     },
@@ -234,14 +242,6 @@
           "url": "https://www.catamountarts.org/show/details/la-bola-negra/",
           "dateKey": "2026-12-30",
           "time": "1:30 pm",
-          "runtimeMinutes": 157
-        },
-        {
-          "slug": "la-bola-negra",
-          "title": "La Bola Negra",
-          "url": "https://www.catamountarts.org/show/details/la-bola-negra/",
-          "dateKey": "2026-12-30",
-          "time": "7:00 pm",
           "runtimeMinutes": 157
         }
       ]
