@@ -1,29 +1,7 @@
 {
-  "generatedAt": "2026-12-05T18:36:57.163Z",
+  "generatedAt": "2026-12-06T00:45:40.511Z",
   "source": "https://www.catamountarts.org/shows/by-genre/film/",
   "days": [
-    {
-      "date": "2026-12-05",
-      "label": "Saturday, December 5",
-      "movies": [
-        {
-          "slug": "wicker",
-          "title": "Wicker",
-          "url": "https://www.catamountarts.org/show/details/wicker/",
-          "dateKey": "2026-12-05",
-          "time": "5:00 pm",
-          "runtimeMinutes": 105
-        },
-        {
-          "slug": "wicker",
-          "title": "Wicker",
-          "url": "https://www.catamountarts.org/show/details/wicker/",
-          "dateKey": "2026-12-05",
-          "time": "7:00 pm",
-          "runtimeMinutes": 105
-        }
-      ]
-    },
     {
       "date": "2026-12-06",
       "label": "Sunday, December 6",
@@ -125,6 +103,34 @@
       ]
     },
     {
+      "date": "2026-12-16",
+      "label": "Wednesday, December 16",
+      "movies": [
+        {
+          "slug": "wicker",
+          "title": "Wicker",
+          "url": "https://www.catamountarts.org/show/details/wicker/",
+          "dateKey": "2026-12-16",
+          "time": "1:30 pm",
+          "runtimeMinutes": 105
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "label": "Thursday, December 17",
+      "movies": [
+        {
+          "slug": "wicker",
+          "title": "Wicker",
+          "url": "https://www.catamountarts.org/show/details/wicker/",
+          "dateKey": "2026-12-17",
+          "time": "7:00 pm",
+          "runtimeMinutes": 105
+        }
+      ]
+    },
+    {
       "date": "2026-12-18",
       "label": "Friday, December 18",
       "movies": [
@@ -156,20 +162,6 @@
           "url": "https://www.catamountarts.org/show/details/la-bola-negra/",
           "dateKey": "2026-12-19",
           "time": "7:00 pm",
-          "runtimeMinutes": 157
-        }
-      ]
-    },
-    {
-      "date": "2026-12-20",
-      "label": "Sunday, December 20",
-      "movies": [
-        {
-          "slug": "la-bola-negra",
-          "title": "La Bola Negra",
-          "url": "https://www.catamountarts.org/show/details/la-bola-negra/",
-          "dateKey": "2026-12-20",
-          "time": "1:30 pm",
           "runtimeMinutes": 157
         }
       ]
@@ -242,6 +234,14 @@
           "url": "https://www.catamountarts.org/show/details/la-bola-negra/",
           "dateKey": "2026-12-30",
           "time": "1:30 pm",
+          "runtimeMinutes": 157
+        },
+        {
+          "slug": "la-bola-negra",
+          "title": "La Bola Negra",
+          "url": "https://www.catamountarts.org/show/details/la-bola-negra/",
+          "dateKey": "2026-12-30",
+          "time": "7:00 pm",
           "runtimeMinutes": 157
         }
       ]
