@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T23:07:43.558Z",
+  "generatedAt": "2026-12-15T16:55:42.133Z",
   "source": "https://www.catamountarts.org/shows/by-genre/film/",
   "days": [
     {
@@ -99,14 +99,6 @@
           "dateKey": "2026-12-23",
           "time": "1:30 pm",
           "runtimeMinutes": 157
-        },
-        {
-          "slug": "la-bola-negra",
-          "title": "La Bola Negra",
-          "url": "https://www.catamountarts.org/show/details/la-bola-negra/",
-          "dateKey": "2026-12-23",
-          "time": "7:00 pm",
-          "runtimeMinutes": 157
         }
       ]
     },
@@ -157,6 +149,14 @@
           "dateKey": "2026-12-30",
           "time": "1:30 pm",
           "runtimeMinutes": 157
+        },
+        {
+          "slug": "la-bola-negra",
+          "title": "La Bola Negra",
+          "url": "https://www.catamountarts.org/show/details/la-bola-negra/",
+          "dateKey": "2026-12-30",
+          "time": "7:00 pm",
+          "runtimeMinutes": 157
         }
       ]
     },
@@ -166,7 +166,7 @@
       "movies": [
         {
           "slug": "the-airways-belonged-to-the-people-wbcn-and-the-american-revolution",
-          "title": "The Airways Belonged to the People: WBCN and The American Revolution",
+          "title": "The Airwaves Belonged to the People: WBCN and The American Revolution",
           "url": "https://www.catamountarts.org/show/details/the-airways-belonged-to-the-people-wbcn-and-the-american-revolution/",
           "dateKey": "2027-01-15",
           "time": "1:30 pm",
@@ -174,7 +174,7 @@
         },
         {
           "slug": "the-airways-belonged-to-the-people-wbcn-and-the-american-revolution",
-          "title": "The Airways Belonged to the People: WBCN and The American Revolution",
+          "title": "The Airwaves Belonged to the People: WBCN and The American Revolution",
           "url": "https://www.catamountarts.org/show/details/the-airways-belonged-to-the-people-wbcn-and-the-american-revolution/",
           "dateKey": "2027-01-15",
           "time": "4:00 pm",
@@ -188,7 +188,7 @@
       "movies": [
         {
           "slug": "the-airways-belonged-to-the-people-wbcn-and-the-american-revolution",
-          "title": "The Airways Belonged to the People: WBCN and The American Revolution",
+          "title": "The Airwaves Belonged to the People: WBCN and The American Revolution",
           "url": "https://www.catamountarts.org/show/details/the-airways-belonged-to-the-people-wbcn-and-the-american-revolution/",
           "dateKey": "2027-01-16",
           "time": "1:30 pm",
@@ -196,7 +196,7 @@
         },
         {
           "slug": "the-airways-belonged-to-the-people-wbcn-and-the-american-revolution",
-          "title": "The Airways Belonged to the People: WBCN and The American Revolution",
+          "title": "The Airwaves Belonged to the People: WBCN and The American Revolution",
           "url": "https://www.catamountarts.org/show/details/the-airways-belonged-to-the-people-wbcn-and-the-american-revolution/",
           "dateKey": "2027-01-16",
           "time": "4:00 pm",
@@ -210,7 +210,7 @@
       "movies": [
         {
           "slug": "the-airways-belonged-to-the-people-wbcn-and-the-american-revolution",
-          "title": "The Airways Belonged to the People: WBCN and The American Revolution",
+          "title": "The Airwaves Belonged to the People: WBCN and The American Revolution",
           "url": "https://www.catamountarts.org/show/details/the-airways-belonged-to-the-people-wbcn-and-the-american-revolution/",
           "dateKey": "2027-01-17",
           "time": "3:30 pm",
