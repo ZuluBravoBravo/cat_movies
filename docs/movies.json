@@ -1,19 +1,11 @@
 {
-  "generatedAt": "2026-12-16T07:51:51.096Z",
+  "generatedAt": "2026-12-16T18:38:24.858Z",
   "source": "https://www.catamountarts.org/shows/by-genre/film/",
   "days": [
     {
       "date": "2026-12-16",
       "label": "Wednesday, December 16",
       "movies": [
-        {
-          "slug": "wicker",
-          "title": "Wicker",
-          "url": "https://www.catamountarts.org/show/details/wicker/",
-          "dateKey": "2026-12-16",
-          "time": "1:30 pm",
-          "runtimeMinutes": 105
-        },
         {
           "slug": "wicker",
           "title": "Wicker",
@@ -155,7 +147,7 @@
           "title": "La Bola Negra",
           "url": "https://www.catamountarts.org/show/details/la-bola-negra/",
           "dateKey": "2026-12-30",
-          "time": "7:00 pm",
+          "time": "1:30 pm",
           "runtimeMinutes": 157
         }
       ]
