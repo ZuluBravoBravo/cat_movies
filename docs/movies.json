@@ -1,19 +1,11 @@
 {
-  "generatedAt": "2026-12-19T18:05:19.603Z",
+  "generatedAt": "2026-12-19T21:34:07.782Z",
   "source": "https://www.catamountarts.org/shows/by-genre/film/",
   "days": [
     {
       "date": "2026-12-19",
       "label": "Saturday, December 19",
       "movies": [
-        {
-          "slug": "la-bola-negra",
-          "title": "La Bola Negra",
-          "url": "https://www.catamountarts.org/show/details/la-bola-negra/",
-          "dateKey": "2026-12-19",
-          "time": "4:00 pm",
-          "runtimeMinutes": 157
-        },
         {
           "slug": "la-bola-negra",
           "title": "La Bola Negra",
@@ -261,14 +253,6 @@
           "dateKey": "2027-01-16",
           "time": "5:00 pm",
           "runtimeMinutes": 88
-        },
-        {
-          "slug": "the-only-living-pickpocket-in-new-york",
-          "title": "The Only Living Pickpocket in New York",
-          "url": "https://www.catamountarts.org/show/details/the-only-living-pickpocket-in-new-york/",
-          "dateKey": "2027-01-16",
-          "time": "7:00 pm",
-          "runtimeMinutes": 88
         }
       ]
     },
@@ -287,6 +271,20 @@
       ]
     },
     {
+      "date": "2027-01-21",
+      "label": "Thursday, January 21",
+      "movies": [
+        {
+          "slug": "the-only-living-pickpocket-in-new-york",
+          "title": "The Only Living Pickpocket in New York",
+          "url": "https://www.catamountarts.org/show/details/the-only-living-pickpocket-in-new-york/",
+          "dateKey": "2027-01-21",
+          "time": "7:00 pm",
+          "runtimeMinutes": 88
+        }
+      ]
+    },
+    {
       "date": "2027-01-22",
       "label": "Friday, January 22",
       "movies": [
@@ -301,9 +299,53 @@
       ]
     },
     {
+      "date": "2027-01-23",
+      "label": "Saturday, January 23",
+      "movies": [
+        {
+          "slug": "club-kid",
+          "title": "Club Kid",
+          "url": "https://www.catamountarts.org/show/details/club-kid/",
+          "dateKey": "2027-01-23",
+          "time": "5:00 pm",
+          "runtimeMinutes": 126
+        },
+        {
+          "slug": "club-kid",
+          "title": "Club Kid",
+          "url": "https://www.catamountarts.org/show/details/club-kid/",
+          "dateKey": "2027-01-23",
+          "time": "7:00 pm",
+          "runtimeMinutes": 126
+        }
+      ]
+    },
+    {
+      "date": "2027-01-24",
+      "label": "Sunday, January 24",
+      "movies": [
+        {
+          "slug": "club-kid",
+          "title": "Club Kid",
+          "url": "https://www.catamountarts.org/show/details/club-kid/",
+          "dateKey": "2027-01-24",
+          "time": "1:30 pm",
+          "runtimeMinutes": 126
+        }
+      ]
+    },
+    {
       "date": "2027-01-27",
       "label": "Wednesday, January 27",
       "movies": [
+        {
+          "slug": "club-kid",
+          "title": "Club Kid",
+          "url": "https://www.catamountarts.org/show/details/club-kid/",
+          "dateKey": "2027-01-27",
+          "time": "1:30 pm",
+          "runtimeMinutes": 126
+        },
         {
           "slug": "club-kid",
           "title": "Club Kid",
@@ -359,56 +401,6 @@
           "title": "Club Kid",
           "url": "https://www.catamountarts.org/show/details/club-kid/",
           "dateKey": "2027-01-30",
-          "time": "7:00 pm",
-          "runtimeMinutes": 126
-        }
-      ]
-    },
-    {
-      "date": "2027-01-31",
-      "label": "Sunday, January 31",
-      "movies": [
-        {
-          "slug": "club-kid",
-          "title": "Club Kid",
-          "url": "https://www.catamountarts.org/show/details/club-kid/",
-          "dateKey": "2027-01-31",
-          "time": "1:30 pm",
-          "runtimeMinutes": 126
-        }
-      ]
-    },
-    {
-      "date": "2027-02-03",
-      "label": "Wednesday, February 3",
-      "movies": [
-        {
-          "slug": "club-kid",
-          "title": "Club Kid",
-          "url": "https://www.catamountarts.org/show/details/club-kid/",
-          "dateKey": "2027-02-03",
-          "time": "1:30 pm",
-          "runtimeMinutes": 126
-        },
-        {
-          "slug": "club-kid",
-          "title": "Club Kid",
-          "url": "https://www.catamountarts.org/show/details/club-kid/",
-          "dateKey": "2027-02-03",
-          "time": "7:00 pm",
-          "runtimeMinutes": 126
-        }
-      ]
-    },
-    {
-      "date": "2027-02-04",
-      "label": "Thursday, February 4",
-      "movies": [
-        {
-          "slug": "club-kid",
-          "title": "Club Kid",
-          "url": "https://www.catamountarts.org/show/details/club-kid/",
-          "dateKey": "2027-02-04",
           "time": "7:00 pm",
           "runtimeMinutes": 126
         }
