@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T17:23:03.256Z",
+  "generatedAt": "2026-12-22T22:16:21.222Z",
   "source": "https://www.catamountarts.org/shows/by-genre/film/",
   "days": [
     {
@@ -119,6 +119,34 @@
       ]
     },
     {
+      "date": "2027-01-10",
+      "label": "Sunday, January 10",
+      "movies": [
+        {
+          "slug": "the-only-living-pickpocket-in-new-york",
+          "title": "The Only Living Pickpocket in New York",
+          "url": "https://www.catamountarts.org/show/details/the-only-living-pickpocket-in-new-york/",
+          "dateKey": "2027-01-10",
+          "time": "1:30 pm",
+          "runtimeMinutes": 88
+        }
+      ]
+    },
+    {
+      "date": "2027-01-13",
+      "label": "Wednesday, January 13",
+      "movies": [
+        {
+          "slug": "the-only-living-pickpocket-in-new-york",
+          "title": "The Only Living Pickpocket in New York",
+          "url": "https://www.catamountarts.org/show/details/the-only-living-pickpocket-in-new-york/",
+          "dateKey": "2027-01-13",
+          "time": "1:30 pm",
+          "runtimeMinutes": 88
+        }
+      ]
+    },
+    {
       "date": "2027-01-15",
       "label": "Friday, January 15",
       "movies": [
@@ -137,14 +165,6 @@
           "dateKey": "2027-01-15",
           "time": "4:00 pm",
           "runtimeMinutes": 119
-        },
-        {
-          "slug": "the-only-living-pickpocket-in-new-york",
-          "title": "The Only Living Pickpocket in New York",
-          "url": "https://www.catamountarts.org/show/details/the-only-living-pickpocket-in-new-york/",
-          "dateKey": "2027-01-15",
-          "time": "7:00 pm",
-          "runtimeMinutes": 88
         }
       ]
     },
@@ -167,14 +187,6 @@
           "dateKey": "2027-01-16",
           "time": "4:00 pm",
           "runtimeMinutes": 119
-        },
-        {
-          "slug": "the-only-living-pickpocket-in-new-york",
-          "title": "The Only Living Pickpocket in New York",
-          "url": "https://www.catamountarts.org/show/details/the-only-living-pickpocket-in-new-york/",
-          "dateKey": "2027-01-16",
-          "time": "5:00 pm",
-          "runtimeMinutes": 88
         },
         {
           "slug": "the-only-living-pickpocket-in-new-york",
