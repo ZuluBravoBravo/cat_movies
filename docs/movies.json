@@ -1,21 +1,7 @@
 {
-  "generatedAt": "2026-12-26T19:55:06.928Z",
+  "generatedAt": "2026-12-26T23:23:09.790Z",
   "source": "https://www.catamountarts.org/shows/by-genre/film/",
   "days": [
-    {
-      "date": "2026-12-26",
-      "label": "Saturday, December 26",
-      "movies": [
-        {
-          "slug": "la-bola-negra",
-          "title": "La Bola Negra",
-          "url": "https://www.catamountarts.org/show/details/la-bola-negra/",
-          "dateKey": "2026-12-26",
-          "time": "7:00 pm",
-          "runtimeMinutes": 157
-        }
-      ]
-    },
     {
       "date": "2026-12-27",
       "label": "Sunday, December 27",
@@ -83,56 +69,6 @@
           "title": "The Only Living Pickpocket in New York",
           "url": "https://www.catamountarts.org/show/details/the-only-living-pickpocket-in-new-york/",
           "dateKey": "2027-01-09",
-          "time": "7:00 pm",
-          "runtimeMinutes": 88
-        }
-      ]
-    },
-    {
-      "date": "2027-01-10",
-      "label": "Sunday, January 10",
-      "movies": [
-        {
-          "slug": "the-only-living-pickpocket-in-new-york",
-          "title": "The Only Living Pickpocket in New York",
-          "url": "https://www.catamountarts.org/show/details/the-only-living-pickpocket-in-new-york/",
-          "dateKey": "2027-01-10",
-          "time": "1:30 pm",
-          "runtimeMinutes": 88
-        }
-      ]
-    },
-    {
-      "date": "2027-01-13",
-      "label": "Wednesday, January 13",
-      "movies": [
-        {
-          "slug": "the-only-living-pickpocket-in-new-york",
-          "title": "The Only Living Pickpocket in New York",
-          "url": "https://www.catamountarts.org/show/details/the-only-living-pickpocket-in-new-york/",
-          "dateKey": "2027-01-13",
-          "time": "1:30 pm",
-          "runtimeMinutes": 88
-        },
-        {
-          "slug": "the-only-living-pickpocket-in-new-york",
-          "title": "The Only Living Pickpocket in New York",
-          "url": "https://www.catamountarts.org/show/details/the-only-living-pickpocket-in-new-york/",
-          "dateKey": "2027-01-13",
-          "time": "7:00 pm",
-          "runtimeMinutes": 88
-        }
-      ]
-    },
-    {
-      "date": "2027-01-14",
-      "label": "Thursday, January 14",
-      "movies": [
-        {
-          "slug": "the-only-living-pickpocket-in-new-york",
-          "title": "The Only Living Pickpocket in New York",
-          "url": "https://www.catamountarts.org/show/details/the-only-living-pickpocket-in-new-york/",
-          "dateKey": "2027-01-14",
           "time": "7:00 pm",
           "runtimeMinutes": 88
         }
@@ -211,6 +147,14 @@
       "label": "Sunday, January 17",
       "movies": [
         {
+          "slug": "the-only-living-pickpocket-in-new-york",
+          "title": "The Only Living Pickpocket in New York",
+          "url": "https://www.catamountarts.org/show/details/the-only-living-pickpocket-in-new-york/",
+          "dateKey": "2027-01-17",
+          "time": "1:30 pm",
+          "runtimeMinutes": 88
+        },
+        {
           "slug": "the-airways-belonged-to-the-people-wbcn-and-the-american-revolution",
           "title": "The Airwaves Belonged to the People: WBCN and The American Revolution",
           "url": "https://www.catamountarts.org/show/details/the-airways-belonged-to-the-people-wbcn-and-the-american-revolution/",
@@ -221,9 +165,67 @@
       ]
     },
     {
+      "date": "2027-01-20",
+      "label": "Wednesday, January 20",
+      "movies": [
+        {
+          "slug": "the-only-living-pickpocket-in-new-york",
+          "title": "The Only Living Pickpocket in New York",
+          "url": "https://www.catamountarts.org/show/details/the-only-living-pickpocket-in-new-york/",
+          "dateKey": "2027-01-20",
+          "time": "1:30 pm",
+          "runtimeMinutes": 88
+        },
+        {
+          "slug": "the-only-living-pickpocket-in-new-york",
+          "title": "The Only Living Pickpocket in New York",
+          "url": "https://www.catamountarts.org/show/details/the-only-living-pickpocket-in-new-york/",
+          "dateKey": "2027-01-20",
+          "time": "7:00 pm",
+          "runtimeMinutes": 88
+        }
+      ]
+    },
+    {
+      "date": "2027-01-21",
+      "label": "Thursday, January 21",
+      "movies": [
+        {
+          "slug": "the-only-living-pickpocket-in-new-york",
+          "title": "The Only Living Pickpocket in New York",
+          "url": "https://www.catamountarts.org/show/details/the-only-living-pickpocket-in-new-york/",
+          "dateKey": "2027-01-21",
+          "time": "7:00 pm",
+          "runtimeMinutes": 88
+        }
+      ]
+    },
+    {
+      "date": "2027-01-22",
+      "label": "Friday, January 22",
+      "movies": [
+        {
+          "slug": "club-kid",
+          "title": "Club Kid",
+          "url": "https://www.catamountarts.org/show/details/club-kid/",
+          "dateKey": "2027-01-22",
+          "time": "7:00 pm",
+          "runtimeMinutes": 126
+        }
+      ]
+    },
+    {
       "date": "2027-01-23",
       "label": "Saturday, January 23",
       "movies": [
+        {
+          "slug": "club-kid",
+          "title": "Club Kid",
+          "url": "https://www.catamountarts.org/show/details/club-kid/",
+          "dateKey": "2027-01-23",
+          "time": "5:00 pm",
+          "runtimeMinutes": 126
+        },
         {
           "slug": "club-kid",
           "title": "Club Kid",
@@ -299,42 +301,6 @@
       ]
     },
     {
-      "date": "2027-01-30",
-      "label": "Saturday, January 30",
-      "movies": [
-        {
-          "slug": "club-kid",
-          "title": "Club Kid",
-          "url": "https://www.catamountarts.org/show/details/club-kid/",
-          "dateKey": "2027-01-30",
-          "time": "5:00 pm",
-          "runtimeMinutes": 126
-        },
-        {
-          "slug": "club-kid",
-          "title": "Club Kid",
-          "url": "https://www.catamountarts.org/show/details/club-kid/",
-          "dateKey": "2027-01-30",
-          "time": "7:00 pm",
-          "runtimeMinutes": 126
-        }
-      ]
-    },
-    {
-      "date": "2027-01-31",
-      "label": "Sunday, January 31",
-      "movies": [
-        {
-          "slug": "club-kid",
-          "title": "Club Kid",
-          "url": "https://www.catamountarts.org/show/details/club-kid/",
-          "dateKey": "2027-01-31",
-          "time": "1:30 pm",
-          "runtimeMinutes": 126
-        }
-      ]
-    },
-    {
       "date": "2027-02-03",
       "label": "Wednesday, February 3",
       "movies": [
@@ -343,7 +309,21 @@
           "title": "Club Kid",
           "url": "https://www.catamountarts.org/show/details/club-kid/",
           "dateKey": "2027-02-03",
-          "time": "1:30 pm",
+          "time": "7:00 pm",
+          "runtimeMinutes": 126
+        }
+      ]
+    },
+    {
+      "date": "2027-02-04",
+      "label": "Thursday, February 4",
+      "movies": [
+        {
+          "slug": "club-kid",
+          "title": "Club Kid",
+          "url": "https://www.catamountarts.org/show/details/club-kid/",
+          "dateKey": "2027-02-04",
+          "time": "7:00 pm",
           "runtimeMinutes": 126
         }
       ]
