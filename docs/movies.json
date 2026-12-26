@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T02:01:23.009Z",
+  "generatedAt": "2026-12-26T08:54:12.028Z",
   "source": "https://www.catamountarts.org/shows/by-genre/film/",
   "days": [
     {
@@ -57,6 +57,20 @@
           "dateKey": "2026-12-30",
           "time": "7:00 pm",
           "runtimeMinutes": 157
+        }
+      ]
+    },
+    {
+      "date": "2027-01-08",
+      "label": "Friday, January 8",
+      "movies": [
+        {
+          "slug": "the-only-living-pickpocket-in-new-york",
+          "title": "The Only Living Pickpocket in New York",
+          "url": "https://www.catamountarts.org/show/details/the-only-living-pickpocket-in-new-york/",
+          "dateKey": "2027-01-08",
+          "time": "7:00 pm",
+          "runtimeMinutes": 88
         }
       ]
     },
@@ -205,70 +219,12 @@
       "label": "Sunday, January 17",
       "movies": [
         {
-          "slug": "the-only-living-pickpocket-in-new-york",
-          "title": "The Only Living Pickpocket in New York",
-          "url": "https://www.catamountarts.org/show/details/the-only-living-pickpocket-in-new-york/",
-          "dateKey": "2027-01-17",
-          "time": "1:30 pm",
-          "runtimeMinutes": 88
-        },
-        {
           "slug": "the-airways-belonged-to-the-people-wbcn-and-the-american-revolution",
           "title": "The Airwaves Belonged to the People: WBCN and The American Revolution",
           "url": "https://www.catamountarts.org/show/details/the-airways-belonged-to-the-people-wbcn-and-the-american-revolution/",
           "dateKey": "2027-01-17",
           "time": "3:30 pm",
           "runtimeMinutes": 119
-        }
-      ]
-    },
-    {
-      "date": "2027-01-22",
-      "label": "Friday, January 22",
-      "movies": [
-        {
-          "slug": "club-kid",
-          "title": "Club Kid",
-          "url": "https://www.catamountarts.org/show/details/club-kid/",
-          "dateKey": "2027-01-22",
-          "time": "7:00 pm",
-          "runtimeMinutes": 126
-        }
-      ]
-    },
-    {
-      "date": "2027-01-23",
-      "label": "Saturday, January 23",
-      "movies": [
-        {
-          "slug": "club-kid",
-          "title": "Club Kid",
-          "url": "https://www.catamountarts.org/show/details/club-kid/",
-          "dateKey": "2027-01-23",
-          "time": "5:00 pm",
-          "runtimeMinutes": 126
-        },
-        {
-          "slug": "club-kid",
-          "title": "Club Kid",
-          "url": "https://www.catamountarts.org/show/details/club-kid/",
-          "dateKey": "2027-01-23",
-          "time": "7:00 pm",
-          "runtimeMinutes": 126
-        }
-      ]
-    },
-    {
-      "date": "2027-01-24",
-      "label": "Sunday, January 24",
-      "movies": [
-        {
-          "slug": "club-kid",
-          "title": "Club Kid",
-          "url": "https://www.catamountarts.org/show/details/club-kid/",
-          "dateKey": "2027-01-24",
-          "time": "1:30 pm",
-          "runtimeMinutes": 126
         }
       ]
     },
@@ -332,6 +288,50 @@
           "url": "https://www.catamountarts.org/show/details/club-kid/",
           "dateKey": "2027-01-30",
           "time": "5:00 pm",
+          "runtimeMinutes": 126
+        },
+        {
+          "slug": "club-kid",
+          "title": "Club Kid",
+          "url": "https://www.catamountarts.org/show/details/club-kid/",
+          "dateKey": "2027-01-30",
+          "time": "7:00 pm",
+          "runtimeMinutes": 126
+        }
+      ]
+    },
+    {
+      "date": "2027-01-31",
+      "label": "Sunday, January 31",
+      "movies": [
+        {
+          "slug": "club-kid",
+          "title": "Club Kid",
+          "url": "https://www.catamountarts.org/show/details/club-kid/",
+          "dateKey": "2027-01-31",
+          "time": "1:30 pm",
+          "runtimeMinutes": 126
+        }
+      ]
+    },
+    {
+      "date": "2027-02-03",
+      "label": "Wednesday, February 3",
+      "movies": [
+        {
+          "slug": "club-kid",
+          "title": "Club Kid",
+          "url": "https://www.catamountarts.org/show/details/club-kid/",
+          "dateKey": "2027-02-03",
+          "time": "1:30 pm",
+          "runtimeMinutes": 126
+        },
+        {
+          "slug": "club-kid",
+          "title": "Club Kid",
+          "url": "https://www.catamountarts.org/show/details/club-kid/",
+          "dateKey": "2027-02-03",
+          "time": "7:00 pm",
           "runtimeMinutes": 126
         }
       ]
